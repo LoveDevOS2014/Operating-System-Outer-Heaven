@@ -43,6 +43,11 @@ Found a neat OS, a dead link, a correction, or a detail that deserves saving? Op
 
 No polished dossier required. A good link and a sentence are a fine start. **The collection gets better one curious discovery at a time.**
 
+## Contributors
+
+- [LoveDevOS2014](https://github.com/LoveDevOS2014)
+- [GitHub Copilot coding agent](https://github.com/apps/copilot-swe-agent) — repository setup and documentation assistance
+
 ---
 
 *Made for people who like operating systems—not quarterly reports.*
