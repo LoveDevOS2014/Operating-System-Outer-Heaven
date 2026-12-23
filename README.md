@@ -1,8 +1,9 @@
 # OS hub
 **Welcome to OS hub**, a repo focased on Opreating systems and all the diffrent kinds
 if you would like a opreating system that is hard to search for this is what it is for or a quick way to get them.![Img of repo](https://github.com/LoveDevOS2014/Opreating-Systems/blob/main/assets/img.png?raw=true)
+# Note on the lack of ISOs
+Sorry for the lack of ISO imgs floppy disk imgs are really small and Iso Imgs are big and github caps at 25 MB making most iso files not allowed and seance floppys are so small it allows it, most isos are around 25-29 MBs while floppys are around 1-5 MBs  :/
 # Operating Systems we have so far
-
  1. Nano Linux [To nano Linux](https://github.com/LoveDevOS2014/Opreating-Systems/tree/main/nanolinux)
  2. Freedos [To freedos](https://github.com/LoveDevOS2014/Opreating-Systems/tree/main/freedos)
  3. Temple os [To temple os](https://github.com/LoveDevOS2014/Opreating-Systems/tree/main/temple%20%20os)
